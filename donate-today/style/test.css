@@ -1,0 +1,169 @@
+.text-main{
+text-align: center;
+  position: relative;
+  display:grid;
+  grid-template-columns: repeat(1,3fr);
+  justify-content: center; /* horizontally center */
+  align-items: center;
+  gap: 5px;
+  color: rgb(236, 229, 229);
+}
+.text-main{
+background-image: url(images/dn.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+}
+.btn-primary{
+       background-color: rgba(255, 89, 89, 1);
+  border: none;
+  color: azure;
+    height: 64px;
+    width: 177px;
+    border-radius: 8px;
+    font-size: 20px;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    
+}
+.amount-details{
+  padding-left: 80px;
+  padding-right: 80px;
+  display: grid;
+  gap: 30px;
+  color:rgba(255, 89, 89, 1);
+  grid-template-columns: repeat(5,1fr);
+}
+.donate-today{
+  text-align: center;
+}
+.button{
+  text-align: center;
+  justify-content: center;
+}
+.btn{
+      background-color: rgba(255, 89, 89, 1);
+  border: none;
+  color: azure;
+    height: 64px;
+    width: 177px;
+    border-radius: 8px;
+    font-size: 20px;
+    align-items: center;
+ text-align: center;
+}
+ 
+.text-lighter-gray{
+  color: rgba(112, 112, 112, 1);
+  text-align: center;
+}
+.text-lighte-gray{
+   color: rgba(112, 112, 112, 1);
+border-radius: 5px;
+border: 1px solid rgba(255, 89, 89, 1);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.items{
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+}
+.text-light-gray{
+ color: rgba(112, 112, 112, 1);
+}
+.container{
+  display: flex;
+  box-sizing: 1px solid grey;
+  border-radius: 5px;
+  weight:360px;
+  height: 352px;
+  gap: 24px;
+  text-align: center;
+  align-items: center;
+  justify-items:center ;
+  padding-left: 157px;
+  padding-right: 157px;
+}
+.items-card1{
+  background-color:rgba(255,89,89,0.1);
+  border-radius: 8px;
+}
+.items-card2{
+  border-radius: 8px;
+  background-color:rgba(79, 157, 166, 0.1);
+}
+.items-card3{
+  border-radius: 8px;
+  background-color: rgba(255, 244, 214, 1);
+}
+/*hero 1 style*/
+.hero1{
+display: flex;
+background-color:rgba(255, 89, 89, 0.1);
+padding: 25px;
+font-size: 1.24em;
+align-items: center;
+border-radius: 25px;
+text-align: center;
+gap: 90px;
+ background-image: url(images/9.jpg);
+ background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 30vh;
+    text-align: center;
+    justify-content: center;
+
+}
+
+.hero2{
+  display: flex;
+background-color:rgba(79, 157, 166, 0.1);
+padding: 25px;
+font-size: 1.24em;
+align-items: center;
+border-radius: 25px;
+gap: 90px;
+text-align: center;
+justify-items: center;
+justify-content: center;
+background-image: url(images/2.avif);
+background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 30vh;
+    
+}
+
+
+.updetes-items{
+  text-align: center;
+  align-items: center;
+justify-items: center;
+}
+.updetes-items input{
+      height: 64px;
+border-radius: 5px;
+background-color: #d6c3b5;
+display: block;
+width: 50%;
+padding:10px 10px;
+border: none;
+align-items: center;
+text-align: center;
+justify-items: center;
+}
+.last-items{
+ background-color: black;
+ color: pink;
+ text-align: center;
+ margin-top: 30px;
+ border-radius: 30px;
+}
+
+
